@@ -31,7 +31,7 @@
     "eslint-plugin-react": "^7.35.2",
     "geist": "^1.2.1",
     "lucide-react": "^0.436.0",
-    "next": "^14.2.13",
+    "next": "14.2.35",
     "next-themes": "^0.3.0",
     "querystring": "^0.2.1",
     "react": "18.2.0",
